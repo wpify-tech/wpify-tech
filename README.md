@@ -17,7 +17,7 @@ alt="WPify — Custom Software, AI Solutions, Web Platforms and Digital Products
 
 <a href="https://readme-typing-svg.demolab.com">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=F52E55&center=true&vCenter=true&repeat=true&width=1040&height=52&lines=Custom+Software+%26+Business+Management+Systems;AI+Solutions+%26+Workflow+Automation;Websites+%26+E-Commerce+Platforms;Mobile+Apps+%26+Scalable+SaaS;UI%2FUX+%E2%80%A2+Performance+%E2%80%A2+SEO+%E2%80%A2+Integrations"
+    src="https://wpify.site/wp-content/uploads/2026/12/wpify-logo-from-svg-scaled.webp"
     alt="WPify digital capabilities"
   />
 </a>
