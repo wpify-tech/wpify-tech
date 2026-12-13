@@ -7,11 +7,6 @@
 
 <div align="center">
 
-<img
-src="wpify-github-hero.svg"
-width="100%"
-alt="WPify — Custom Software, AI Solutions, Web Platforms and Digital Products"
-/>
 
 <br/>
 
